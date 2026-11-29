@@ -7,3 +7,4 @@ def ft_count_harvest_recursive():
         print(f'Day {i}')
     num = int(input("Days until harvest: "))
     ft_recursive(num)
+    print("Harvest time!")
